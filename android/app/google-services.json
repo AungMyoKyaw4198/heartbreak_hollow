@@ -1,0 +1,62 @@
+{
+  "project_info": {
+    "project_number": "278088707462",
+    "project_id": "heartbreak-hollow",
+    "storage_bucket": "heartbreak-hollow.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:278088707462:android:16a507dd49bbb94af6d007",
+        "android_client_info": {
+          "package_name": "com.xlance.heartbreakhollow"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "278088707462-58ch9cbir8vm8j9hnh3hptuoegauucb0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.xlance.heartbreakhollow",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "278088707462-goht0guc0m8njvq32g3ie551qnnml4qh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.xlance.heartbreakhollow",
+            "certificate_hash": "77578a70e0dd41e2d5bede986769b7574f46a61f"
+          }
+        },
+        {
+          "client_id": "278088707462-8n3hci7j5vefmgb95ej8tua2qnsjjatt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGCSZd_yR7xu90COZxdXKErIrDJwsV-3A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "278088707462-8n3hci7j5vefmgb95ej8tua2qnsjjatt.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "278088707462-8bpcb0dj7rqr6n95oe5l51ou3s271h7j.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.xlance.heartbreakhollow"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
